@@ -83,4 +83,4 @@ end)
 
 setreadonly(mt, true)
 
-loadstring(game:HttpGet("https://github.com/notpoiu/cobalt/releases/latest/download/Cobalt.luau"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/XiaoYLuau/tool/main/CobaltMain.lua", true))()
